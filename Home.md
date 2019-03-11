@@ -1,0 +1,1 @@
+This Jekyll template is based on Jekyll's Minima theme.
