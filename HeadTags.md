@@ -5,7 +5,7 @@ The documentation for the RSS 2.0 standard can be found [here](https://cyber.har
 The items that have ~~strike through~~ styling are not included in the feed.
 
 Tag | Standard | Necessity | Declaration | Desctiption
- - | - | - | - | -
+| - | - | - | - | -
 title | RSS, iTunes | required | `<title>[…]<\title>` | The title of the podcast.
 link | RSS, iTunes | required | `<link>[…]</link>` | The link to the root of the website.
 description | RSS, iTunes | required | `<description>[…]</decstioption>` | The desctiption of the podcast, so that users can quickly know what it is about.
