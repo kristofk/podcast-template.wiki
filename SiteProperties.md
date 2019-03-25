@@ -58,3 +58,57 @@ Name | Necessity | Default value | Options | Description
  | | | | 
  | | | | 
  | | | | 
+
+### `title`
+**Required.**
+
+### `desctiption`
+**Required.**
+
+### `language`
+Optional.
+
+### `managingEditorName`
+Optional.
+
+### `managingEditorEmail`
+Optional.
+
+### `webMasterName`
+Optional.
+
+### `webMasterEmail`
+Optional.
+
+### `category`
+Optional, **Recommended.**
+
+### `itunesType`
+Optional, **Recommended.**<br>
+Default value: `episodic`<br>
+Options: `episodic` / `serial`
+
+### `iTunesSubtitle`
+Optional, **Recommended.**
+
+### ``
+
+### ``
+
+### ``
+
+### ``
+
+### ``
+
+### ``
+
+### ``
+
+### ``
+
+### ``
+
+### ``
+
+### ``
