@@ -37,7 +37,7 @@ The following table containes all the properties that you can specify in the `_c
 **Desctiption**: What a property means and does.
 
 Name | Necessity | Default value | Options | Description
- - | - | - | - | -
+| - | - | - | - | -
  title | required | - | - | The name of the podcast.
  desctiption| required | - | - | The short description of the podcast explaining what it is about for listeners and potencial listeners.
  language | optional | - | - | The language of the podcast and the website.
