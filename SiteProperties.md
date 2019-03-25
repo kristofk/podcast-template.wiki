@@ -48,16 +48,6 @@ Name | Necessity | Default value | Options | Description
  category | optional, recommended | - | It is recommended to select from the [iTunes categories](https://help.apple.com/itc/podcasts_connect/#/itc9267a2f12). | The category of the content. If you don't choose from the iTunes categories then you need to fill out the `ituens:category` property.
  itunesType | optional, recommended | `episodic`  | `episodic` / `serial` | **Episodic**: Specify episodic for stand-alone episodes or when you want your episodes presented and recommended newest-to-oldest. This option also supports seasons, with the newest episode at the top. For new subscribers, Apple Podcasts adds the newest, most recent episode in their Library. **Serial**: Specify serial when you want your episodes presented and recommended oldest-to-newest. This option supports narratives, storytelling, thematic, and multiple seasons. For new subscribers, Apple Podcasts adds the first episode to their Library, or the entire current season if using seasons.
  iTunesSubtitle | optional, recommended | - | - | A single line sentence about your podcast. A tag line is great here.
- | | | | 
- | | | | 
- | | | | 
- | | | | 
- | | | | 
- | | | | 
- | | | | 
- | | | | 
- | | | | 
- | | | | 
 
 ### `title`
 **Required.**
