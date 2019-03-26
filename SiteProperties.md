@@ -74,9 +74,11 @@ Optional.
 Optional, **Recommended.**
 
 ### `itunesType`
+---
 Optional, **Recommended.**<br>
 Default value: `episodic`<br>
 Options: `episodic` / `serial`
+---
 
 ### `iTunesSubtitle`
 Optional, **Recommended.**
