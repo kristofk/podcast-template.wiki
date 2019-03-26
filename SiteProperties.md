@@ -50,38 +50,65 @@ Name | Necessity | Default value | Options | Description
  iTunesSubtitle | optional, recommended | - | - | A single line sentence about your podcast. A tag line is great here.
 
 ### `title`
+---
 **Required.**
+
+The name of the podcast.
 
 ### `desctiption`
+---
 **Required.**
 
+The short description of the podcast explaining what it is about for listeners and potencial listeners.
+
 ### `language`
+---
 Optional.
+
+The language of the podcast and the website.
 
 ### `managingEditorName`
+---
 Optional.
+
+The name of the person responsible for the editorial content.
 
 ### `managingEditorEmail`
+---
 Optional.
+
+The contact email of the managing editor.
 
 ### `webMasterName`
+---
 Optional.
+
+The name of the person responsible for technical issues.
 
 ### `webMasterEmail`
+---
 Optional.
 
+The contact email of the web master.
+
 ### `category`
-Optional, **Recommended.**
+---
+Optional, **Recommended.**<br>
+Options: Recommended to select from the [iTunes categories](https://help.apple.com/itc/podcasts_connect/#/itc9267a2f12).
+
+The category of the content. If you don't choose from the iTunes categories then you need to fill out the `ituens:category` property.
 
 ### `itunesType`
 ---
 Optional, **Recommended.**<br>
 Default value: `episodic`<br>
 Options: `episodic` / `serial`
----
+
+**Episodic**: Specify episodic for stand-alone episodes or when you want your episodes presented and recommended newest-to-oldest. This option also supports seasons, with the newest episode at the top. For new subscribers, Apple Podcasts adds the newest, most recent episode in their Library.<br> **Serial**: Specify serial when you want your episodes presented and recommended oldest-to-newest. This option supports narratives, storytelling, thematic, and multiple seasons. For new subscribers, Apple Podcasts adds the first episode to their Library, or the entire current season if using seasons.
 
 ### `iTunesSubtitle`
-Optional, **Recommended.**
+---
+Optional, **Recommended.**<br>
 
 ### ``
 
