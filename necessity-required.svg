@@ -1,29 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg width="150px" height="25px" viewBox="0 0 150 25" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg width="151px" height="15px" viewBox="0 0 151 15" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
     <!-- Generator: Sketch 54.1 (76490) - https://sketchapp.com -->
     <title>necessity-required</title>
     <desc>Created with Sketch.</desc>
     <defs>
-        <rect id="path-1" x="0" y="0" width="150" height="25" rx="8"></rect>
+        <rect id="path-1" x="2.84217094e-14" y="0" width="150" height="15" rx="7.5"></rect>
     </defs>
-    <g id="necessity-required" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+    <g id="necessity-required" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" transform="translate(1.000000, 0.000000)">
         <g id="Group">
             <mask id="mask-2" fill="white">
                 <use xlink:href="#path-1"></use>
             </mask>
             <use id="Mask" fill="#D8D8D8" xlink:href="#path-1"></use>
             <g mask="url(#mask-2)">
-                <g id="Required" transform="translate(75.000000, 0.000000)">
-                    <rect id="Rectangle-Copy" fill="#FF2D55" x="0" y="0" width="75" height="25"></rect>
-                    <text font-family="HelveticaNeue-Bold, Helvetica Neue" font-size="12" font-weight="bold" letter-spacing="0.05561411" fill="#FFFFFF">
-                        <tspan x="11.3935436" y="17">Required</tspan>
-                    </text>
-                </g>
-                <g id="Necessity">
-                    <rect id="Rectangle" fill="#EFEFF4" x="0" y="0" width="75" height="25"></rect>
-                    <text font-family="HelveticaNeue-Bold, Helvetica Neue" font-size="12" font-weight="bold" letter-spacing="0.05561411" fill="#212020">
-                        <tspan x="9.2537365" y="17">Necessity</tspan>
-                    </text>
+                <g transform="translate(0.000000, 0.000000)">
+                    <g id="Required" transform="translate(75.000000, 0.000000)">
+                        <rect id="Rectangle-Copy" fill="#FF2D55" x="0" y="0" width="75" height="15"></rect>
+                        <text font-family="HelveticaNeue-Bold, Helvetica Neue" font-size="12" font-weight="bold" letter-spacing="0.05561411" fill="#FFFFFF">
+                            <tspan x="11.3935436" y="12">Required</tspan>
+                        </text>
+                    </g>
+                    <g id="Necessity">
+                        <rect id="Rectangle" fill="#EFEFF4" x="0" y="0" width="75" height="15"></rect>
+                        <text font-family="HelveticaNeue-Bold, Helvetica Neue" font-size="12" font-weight="bold" letter-spacing="0.05561411" fill="#212020">
+                            <tspan x="9.2537365" y="12">Necessity</tspan>
+                        </text>
+                    </g>
                 </g>
             </g>
         </g>
