@@ -1,10 +1,8 @@
 This is a collection of all the properties that can be specified for the podcast.
 
-The format of each item in the list is **[name of property] [necessity level], [requirer]**
-
 The name of the property can be used in the `config.yml` file with the following syntax: `[name of property]: [value]`.
 
-*Some of the descriptions of the following items were imported from external source. In these cases the source will be linked to at the end of the description.*
+*Some of the descriptions of the following items were imported from external source. In these cases the source is at the end of the description.*
 
 ## Properties
 
