@@ -1,220 +1,392 @@
-# Properties for each episode
+This is a collection of the properties that can be specified for each episode in the podcast.
 
-These properties are inclueded in the header of each post between `---`.
+## Porperties
 
-Some of these properties are required in order for the podcast to function properly.
+- [title](#title)
+- [link](#link)
+- [description](#description)
+- [author](#author)
+- [category](#category)
+    - [categoryDomain](#categoryDomain)
+- [comments](#comments)
+- [enclosure](#enclosure)
+    - [enclosureUrl](#enclosureUrl)
+    - [enclosureLength](#enclosureLength)
+    - [enclosureType](#enclosureType)
+- [guid](#guid)
+    - [guidIsPermalink](#guidIsPermalink)
+- [pubDate](#pubDate)
+- [source](#source)
+    - [sourceUrl](#sourceUrl)
+    - [sourceTitle](#sourceTitle)
+- [itunesTitle](#ituensTitle)
+- [itunesDuration](#itunesDuration)
+- [itunesImage](#itunesImage)
+- [itunesExplicit](#itunesExplicit)
+- [itunesEpisode](#itunesEpisode)
+- [itunesSeason](#itunesSeason)
+- [itunesEpisodeType](#itunesEpisodeType)
+- [itunesBlock](#itunesBlock)
 
-Some properties are optional, so they aren't technically required but some are strongly recommended. This is indicated for each property in this document.
+## Details of the properties
 
-The itunes tags are optional but if you want to have the chance to be featured in Apple Podcasts then you should fill theme out.
+### title
 
-```sh
----
-# Jekyll properties
-layout: post
-slug: /1
-# RSS 2.0 properties
-title: "Welcome to Jekyll!"
-description:
-author:
-comments:
-date:   2019-03-07 13:54:00 +0100
-# iTunes properties
-itunesSubtitle:
-itunesSummary:
-itunesBlock:
-itunesEpisode:
-itunesSeason:
-itunesEpisodeType:
-itunesExplicit:
-itunesImage:
-# Audio file properties
-audioFileLinkType:
-audioFile: /audio-files/1-welcome-to-cmdswift.mp3
-duration: 19:33
-length: 1173
----
-```
+**Necessity:** required / optional (All elements of an item are optional, however at least one of title or description must be present.)
 
-## Jekyll properties
+**Authority:** RSS Advisory Board
 
-### `layout`
-**Necessity**: required<br>
-**Options**: `post` / technically there are other options but they are not relevant for podcast episodes
+> The title of the item. **/RSS Advisory Board/**
 
-If you want the episode to appear on the website and the feed then make sure to include this property.
+### link
 
-### `slug`
-**Necessity**: optional
+**Necessity:** discouraged
 
-The link to each episode is `/episodes/<episode-title>`. If a slug is specified then the url is `/episodes/<slug>`. A good option for the slug is the episode number.
+**Default value:** the link of this post
 
-## RSS2.0 Properties
+**Syntax:** Full URL
 
-### `title`
-**Necessity**: At least the title or the description must be populated. It is recommended you fill out both.
+**Authority:** RSS Advisory Board
 
-The title of the episode.
+> The URL of the item. **/RSS Advisory Board/**
 
-### `description`
-**Necessity**: At least the title or the description must be populated. It is recommended you fill out both.
+> An episode link URL.
+>
+> This is used when an episode has a corresponding webpage.
+> **/Apple/**
 
-A short description of the episoe. This could also be an excerpt of the episode.
+### description
 
-### `author`
-**Necessity**: Optional<br>
-**Default value**: Name of the podcast.
+**Necessity:** required / optional
 
-It is a best practice to have the name of the Podcast as the author for the episodes. If you want the host(s) to appear or completly different authors then you can specify here.
+**Default value:** IMPORTANT: This property is the body of the posts. If you want the body of the post to differ from the description property, then you can specify this value in the header.
 
-### `comments`
-**Necessity**: Optional
+**Authority:** RSS Advisory Board, Apple
 
-If you have a place to direct people to leave comments then specify it here.
+> The item synopsis. **/RSS Advisory Board/**
 
-### `date`
-**Necessity**: required
+> An episode description.
+>
+> `description` is text containing one or more sentences describing your episode to potential listeners. You can specify up to 4000 characters. You can use rich text formatting and some HTML (\<p>, \<ol>, \<ul>, \<li>, \<a>) if wrapped in the \<CDATA> tag.
+> **/Apple/**
 
-The date of the publication.
+> You can use ritch text formatting, simple markdown and HTML formatting specified by Apple as the contents are encoded. **/Podcast-template/**
 
-## iTunes Properties
+### author
 
-### `itunesSubtitle`
-**Necessity**: optional
+**Necessity:** optional
 
-A single descriptive sentence about the episode. It is going to appear under the title.
+**Default value:** Value of `site.email` and `site.title`.
 
-### `itunesSummary`
-**Necessity**: optional
+**Syntax:** `[email of the podcast] ([name of the podcast])`
 
-One or more descriptive sentences summarizing your episode for potential listeners. You can specify up to 4000 characters.
+**Authority:** RSS Advisory Board
 
-### `itunesBlock`
-**Necessity**: optional<br>
-**Options**: `Yes`
+> Email address of the author of the item.
+>
+> It's the email address of the author of the item. For newspapers and magazines syndicating via RSS, the author is the person who wrote the article that the <item> describes. For collaborative weblogs, the author of the item might be different from the managing editor or webmaster. For a weblog authored by a single individual it would make sense to omit the <author> element.
+> **/RSS Advisory Board/**
 
-If you want an individual episode not to appear in iTunes then you can set this property for each episode.
+### category
 
-### `itunesEpisode`
-**Necessity**: optional
+**Necessity:** discouraged
 
-An episode number.<br>
-Where episode is a non-zero integer (1, 2, 3, etc.) representing your episode number.<br>
-Use this tag to specify the recommended order for episodes within a season.
+**Default value:** The value of the `categroy` property for the Podcast.
 
-### `itunesSeason`
-**Necessity**: optional
+**Options:** It is recommended to choose from the [iTunes categories](https://help.apple.com/itc/podcasts_connect/#/itc9267a2f12).
 
-The episode season number.<br>
-Where season is a non-zero integer (1, 2, 3, etc.) representing your season number.<br>
-To allow the season feature for shows containing a single season, if only one season exists in the RSS feed, Apple Podcasts doesn’t display a season number. When you add a second season to the RSS feed, Apple Podcasts displays the season numbers.
+**Authority:** RSS Advisory Board
 
-### `itunesEpisodeType`
-**Necessity**: optional<br>
-**Default value**: `full`<br>
-**Options**: `full`/ `trailer`/ `bonus`
+> Includes the item in one or more categories. **/RSS Advisory Board/**
+>
 
-**full**: when you are submitting the complete content of your show.<br>
-**trailer**: when you are submitting a short, promotional piece of content that represents a preview of your current show.<br>
- **bonus**: when you are submitting extra content for your show (for example, behind the scenes information or interviews with the cast) or cross-promotional content for another show.
+### comments
 
-### `itunesExplicit`
-**Necessity**: optional<br>
-**Options**: `yes | explicit | true` / `no | clean | false`
+**Necessity:** optional
 
-If the episode differs from the rest of the episodes in terms of explicit content then you can specify explicit for this individual episode.
+**Authority:** RSS Advisory Board
 
-### `itunesImage`
-**Necessity**: optional
+> URL of a page for comments relating to the item. **/RSS Advisory Board/**
 
-The episode artwork.<br>
-Artwork must be a minimum size of 1400 x 1400 pixels and a maximum size of 3000 x 3000 pixels, in JPEG or PNG format, 72 dpi, with appropriate file extensions (.jpg, .png), and in the RGB colorspace. These requirements are different from the standard RSS image tag specifications.
+### enclosure
 
-## Audio file properties
+> Describes a media object that is attached to the item. **/RSS Advisory Board/**
 
-### `audioFileLinkType`
-**Necessity**: optional<br>
-**Default value**: `relative`<br>
-**Options**: `relative` / `absolute`
+> The episode content, file size, and file type information.
+>
+> The <enclosure> tag has three attributes: URL, length, and type.
+> **/Apple/**
 
-This specifies, what kind of link you put into the next property: `audioFile`.
+> This is property that may appear in the feed but you cannot edit it directly. It is made up of three other properties: `enclosureUrl`, `enclosureLength` and `enclosureType`. If all three of the afformentioned properties are defined then this property will appear in the feed.
 
-**Relative** means that the link is relative to the root directory of this website.<br>
-**Absolute** means that you provide a full link. If you are referring to an external source then this is the way to go.
+### enclosureUrl
 
-### `audioFile`
-**Necessity**: required
+**Necessity:** required
 
-The link to your audio file. The file has to be `.mp3`.
+**Authority:** RSS Advisory Board, Apple
 
-### `duration`
-**Necessity**: required
+> The URL attribute points to your podcast media file. The file extension specified within the URL attribute determines whether or not content appears in the podcast directory. Supported file formats include M4A, MP3, MOV, MP4, M4V, and PDF. **/Apple/**
 
-The lengt of the epidoe as `hh:mm:ss`.
+### enclosureLength
 
-### `length`
-**Necessity**: required
+**Necessity:** required
 
-The length of the episode in seconds.
+**Syntax:** The size of the file in bytes.
 
----
-# Properties for RSS 2.0
+**Authority:** RSS Advisory Board, Apple
 
-- title
-- ~~link~~ automatic
-- description
-- author
-- ~~category~~ site category
-- comments
-- ~~enclosure~~ > audioFile
-- ~~guid~~ automatic
-- pubDate > date
-- ~~source~~ not relevant
+> The length attribute is the file size in bytes. You can find this information in the properties of your podcast file (on a Mac, choose File > Get Info and refer to the size field). **/Apple/**
 
+### enclosureType
 
-# Properties for itunes
+**Necessity:** recommended
 
-- ~~content:encoded~~ doesn't regard the user
-- ~~description~~ rss2.0
-- subtitle
-- summary
-- ~~title~~ rss2.0
-- ~~enclosure~~ rss2.0
-- ~~guid~~ rss2.0
-- ~~author~~ rss2.0
-- block
-- duration > audiofile
-- episode
-- type
-- explicit
-- image
-- ~~isClosedCaptioned~~ videos not supported
-- season
-- ~~link~~ rss2.0
-- ~~pubDate~~ rss2.0
+**Default value:** `audio/mpeg` (aka. mp3)
 
-Jekyll
-- layout
-- slug
+**Options:** `audio/x-m4a`, `audio/mpeg`, `video/quicktime`, `video/mp4`, `video/x-m4v` and `application/pdf`
 
-RSS2.0
-- title
-- description
-- author (site.title)
-- comments
-- date
+**Authority:** RSS Advisory Board, Apple
 
-iTunes
-- subtitle
-- summary
-- block (site.block)
-- episodeNumber
-- type (full)
-- explicit (site.explicit)
-- image (site.image)
-- seasonNum
+> The type attribute provides the correct category for the type of file you are using. The type values for the supported file formats are: audio/x-m4a, audio/mpeg, video/quicktime, video/mp4, video/x-m4v, and application/pdf. **/Apple/**
 
-Audio file
-- auidioFile
-- lengt
-- duration
+### guid
+
+**Necessity:** recommended
+
+**Default value:** The URL of this post.
+
+**Authority:** RSS Advisory Board, Apple
+
+> A string that uniquely identifies the item. **/RSS Advisory Board/**
+
+> The episode’s globally unique identifier ([GUID](https://cyber.harvard.edu/rss/rss.html#ltguidgtSubelementOfLtitemgt)).
+>
+> It is very important that each episode have a unique GUID and that it never changes, even if an episode’s metadata, like title or enclosure URL, do change.
+>
+> [Globally unique identifiers (GUID)](https://help.apple.com/itc/podcasts_connect/#/itc5e66a7048) are case-sensitive strings. If a GUID is not provided an episode’s enclosure URL will be used instead. If a GUID is not provided, make sure that an episode’s enclosure URL is unique and never changes.
+>
+> Failing to comply with these guidelines may result in duplicate episodes being shown to listeners, inaccurate data in [Podcast Analytics](https://help.apple.com/itc/podcastsanalytics/), and can cause issues with your podcasts’s listing and chart placement in Apple Podcasts.
+> **/Apple/**
+
+> There is another part to this property: the `guidIsPermalink` property that is optional.
+
+### guidIsPermalink
+
+**Necessity:** optional
+
+**Options:** `true`
+
+**Authority:** RSS Advisory Board
+
+> If you specify this property as `true` then RSS readers may use it as a link to the episode. This property doesn't effect whether `guid` appears in the feed or not. **/Podcast-template/**
+
+### pubDate
+
+**Necessity:** recommended
+
+**Default value:** The date that appears in the name of the file.
+
+**Syntax:** [RFC2822](http://www.faqs.org/rfcs/rfc2822.html) - 3.3. Date and Time Specification e.g. `Wed, 15 Jun 2019 19:00:00 GMT`
+
+**Authority:** RSS Advisory Board, Apple
+
+> Its value is a date, indicating when the item was published. If it's a date in the future, aggregators may choose to not display the item until that date. **/RSS Advisory Board/**
+
+> The date and time when an episode was released. **/Apple/**
+
+### source
+
+This property is a property that may appear in the feed but you cannot directly edit it. This property is made up of 2 other properties: `sourceURl` and `sourceTitle`. If both of those properties are defined then this property will appear in the feed.
+
+> The purpose of this element is to propagate credit for links, to publicize the sources of news items. **/RSS Advisory Board/**
+
+### sourceUrl
+
+**Necessity:** optional
+
+**Options:** The
+
+**Authority:** RSS Advisory Board
+
+> The URL to the source RSS feed. **/Podcast-template/**
+
+### sourceTitle
+
+**Necessity:** optional
+
+**Authority:** RSS Advisory Board
+
+> The name of where the episode come from. **/Podcast-template/**
+
+### itunesTitle
+
+**Necessity:** discouraged / required
+
+**Default value:** The value of the `title` property.
+
+**Authority:** Apple
+
+> An episode title.
+>
+> `title` is a string containing a clear, concise name for your episode.
+>
+> For Apple Podcasts, don’t specify the episode number or season number in this tag. Instead, specify those details in the appropriate tags ( `<itunes:episode>`, `<itunes:season>`). Also, do not repeat the title of your show within your episode title.
+>
+> Separating episode and season number from the title makes it possible for Apple to easily index and order content from all shows.
+>
+> You can still specify your raw episode title using the default RSS `<title>` tag, however Apple does not currently use this information.
+> **/Apple/**
+
+> If you want the `title` and `ituensProperty` to differ. **/Podcast-template/**
+
+### itunesDuration
+
+**Necessity:** recommended
+
+**Syntax:** The duration of the episode in seconds.
+
+**Authority:** Apple
+
+> The duration of an episode.
+>
+> Different duration formats are accepted however it is recommended to convert the length of the episode into seconds.
+> **/Apple/**
+
+### itunesImage
+
+**Necessity:** discouraged, recommended
+
+**Default value:** The value of `itunesImage` in the channel properties.
+
+**Syntax:** Full URL.
+
+**Authority:** Apple
+
+> The episode artwork.
+>
+> You should use this tag when you have a high quality, episode-specific image you would like listeners to see.
+>
+> Specify your episode artwork using the <a href> attribute in the <itunes:image> tag.
+>
+> Depending on their device, listeners see your episode artwork in varying sizes. Therefore, make sure your design is effective at both its original size and at thumbnail size. You should include a title, brand, or source name as part of your episode artwork. To avoid technical issues when you update your episode artwork, be sure to:
+>
+> Change the artwork file name and URL at the same time
+>
+> Verify the web server hosting your artwork allows HTTP head requests
+>
+> Artwork must be a minimum size of 1400 x 1400 pixels and a maximum size of 3000 x 3000 pixels, in JPEG or PNG format, 72 dpi, with appropriate file extensions (.jpg, .png), and in the RGB colorspace. These requirements are different from the standard RSS image tag specifications.
+>
+> Make sure the file type in the URL matches the actual file type of the image file.
+> **/Apple/**
+
+### itunesExplicit
+
+**Necessity:** recommended
+
+**Options:** `true` or `false`
+
+**Authority:** Apple
+
+> The episode parental advisory information.
+>
+> Where the explicit value can be one of the following:
+>
+> true. If you specify true, indicating the presence of explicit content, Apple Podcasts displays an [Explicit](https://help.apple.com/itc/podcasts_connect/#/itcfafb6d665) parental advisory graphic for your episode.
+>
+> Episodes containing explicit material aren’t available in some Apple Podcasts territories.
+>
+> false. If you specify false, indicating that the episode does not contain explicit language or adult content, Apple Podcasts displays a [Clean](https://help.apple.com/itc/podcasts_connect/#/itcb343e8058) parental advisory graphic for your episode.
+> **/Apple/**
+
+### itunesEpisode
+
+**Necessity:** recommended
+
+**Authority:** Apple
+
+> An episode number.
+>
+> If all your episodes have numbers and you would like them to be ordered based on them use this tag for each one.
+>
+> Episode numbers are optional for <itunes:type> episodic shows, but are mandatory for serial shows.
+>
+> Where episode is a non-zero integer (1, 2, 3, etc.) representing your episode number.
+> **/Apple/**
+
+> You can skip this property if you don't want to indicate episode numbers. **/Podcast-template/**
+
+### itunesSeason
+
+**Necessity:** recommended
+
+**Authority:** Apple
+
+> The episode season number.
+>
+> If an episode is within a season use this tag.
+>
+> Where season is a non-zero integer (1, 2, 3, etc.) representing your season number.
+>
+> To allow the season feature for shows containing a single season, if only one season exists in the RSS feed, Apple Podcasts doesn’t display a season number. When you add a second season to the RSS feed, Apple Podcasts displays the season numbers.
+> **/Apple/**
+
+> You can skip this property if you don't want to indicate seasons numbers. **/Podcast-template/**
+
+### itunesEpisodeType
+
+**Necessity:** recommended
+
+**Options:** `full` or `trailer` or `bonus`
+
+**Authority:** Apple
+
+> The episode type.
+>
+> If an episode is a trailer or bonus content, use this tag.
+>
+> Where the episodeType value can be one of the following:
+>
+> - full (default). Specify full when you are submitting the complete content of your [show](https://help.apple.com/itc/podcasts_connect/#/itca5dea085b).
+>
+> - trailer. Specify trailer when you are submitting a short, promotional piece of content that represents a preview of your current show.
+>
+> - bonus. Specify bonus when you are submitting extra content for your show (for example, behind the scenes information or interviews with the cast) or cross-promotional content for another show.
+>
+> The rules for using trailer and bonus tags depend on whether the <itunes:season> and <itunes:episode> tags have values:
+>
+> **trailer:**
+>
+> - No season or episode number: a show trailer
+>
+> - A season number and no episode number: a season trailer. (Note: an episode trailer should have a different <guid> than the actual episode)
+>
+> - Episode number and optionally a season number: an  episode trailer/teaser, later replaced with the actual episode
+>
+> **bonus:**
+>
+> - No season or episode number: a show bonus
+>
+> - A season number: a season bonus
+>
+> - Episode number and optionally a season number: a bonus episode related to a specific episode
+
+### itunesBlock
+
+**Necessity:** recommended
+
+**Options:** `Yes`
+
+**Authority:** Apple
+
+> The episode show or hide status.
+>
+> If you want an episode removed from the Apple directory, use this tag.
+>
+> Specifying the <itunes:block> tag with a Yes value prevents that episode from appearing in Apple Podcasts.
+>
+> For example, you might want to block a specific episode if you know that its content would otherwise cause the entire podcast to be removed from Apple Podcasts.
+>
+> Specifying any value other than Yes has no effect.
+> **/Apple/**
+
+> This property will only have effect if yo specify `Yes`. Otherwise you can define anything else or leave it empty. **/Podcast-template/**
