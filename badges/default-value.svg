@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="68px" height="12px" viewBox="0 0 68 12" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 54.1 (76490) - https://sketchapp.com -->
+    <title>default-value</title>
+    <desc>Created with Sketch.</desc>
+    <g id="default-value" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <rect id="Rectangle" fill="#8E8E93" x="0" y="0" width="68" height="12" rx="6"></rect>
+        <text id="Default-Value" font-family="HelveticaNeue, Helvetica Neue" font-size="8" font-weight="normal" letter-spacing="0.03707608" fill="#FFFFFF">
+            <tspan x="4.34700548" y="9">Default Value</tspan>
+        </text>
+        <text id="T" font-family="AmericanTypewriter-Bold, American Typewriter" font-size="12" font-weight="bold" letter-spacing="0.0556141213" fill="#FFFFFF">
+            <tspan x="54.8201929" y="11">T</tspan>
+        </text>
+    </g>
+</svg>

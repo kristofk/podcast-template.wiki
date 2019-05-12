@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="95px" height="12px" viewBox="0 0 95 12" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 54.1 (76490) - https://sketchapp.com -->
+    <title>necessity-discouraged</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <rect id="path-1" x="0" y="0" width="95" height="12" rx="4"></rect>
+    </defs>
+    <g id="necessity-discouraged" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <mask id="mask-2" fill="white">
+            <use xlink:href="#path-1"></use>
+        </mask>
+        <g id="Rectangle"></g>
+        <g id="Necessity" mask="url(#mask-2)">
+            <rect id="Rectangle" fill="#EFEFF4" fill-rule="evenodd" x="0" y="0" width="44" height="12"></rect>
+            <text font-family="HelveticaNeue, Helvetica Neue" font-size="9" font-weight="normal" letter-spacing="0.04171058" fill="#212020">
+                <tspan x="2.14730239" y="9">Necessity</tspan>
+            </text>
+        </g>
+        <g id="Discouraged" mask="url(#mask-2)">
+            <g transform="translate(44.000000, 0.000000)">
+                <rect id="Rectangle" fill="#8E8E93" fill-rule="evenodd" x="0" y="0" width="51" height="12"></rect>
+                <text id="Discouraged" fill="none" font-family="HelveticaNeue, Helvetica Neue" font-size="8" font-weight="normal" letter-spacing="0.03707608">
+                    <tspan x="2.62808156" y="8" fill="#FFFFFF">Discouraged</tspan>
+                </text>
+            </g>
+        </g>
+    </g>
+</svg>
