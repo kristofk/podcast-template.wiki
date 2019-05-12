@@ -7,45 +7,45 @@ The name of the property can be used in the `config.yml` file with the following
 *Some of the descriptions of the following items were imported from external source. In these cases the source will be linked to at the end of the description.*
 
 ## Properties
-- [title](#title)
-- [link](#link)
-- [description](#description)
-- [language](#language)
-- [copyright](#copyright)
-- [managingEditor](#managingEditor)
-- [webMaster](#webMaster)
-- [pubDate](#pubDate)
-- [lastBuildDate](#lastBuildDate)
-- [category](#category)
-- [generator](#generator)
-- [docs](#docs)
-- [cloud](#cloud)
-- [ttl](#ttl)
+- [title](#title-)
+- [link](#link--)
+- [description](#description-)
+- [language](#language-)
+- [copyright](#copyright--)
+- [managingEditor](#managingeditor-)
+- [webMaster](#webmaster-)
+- [pubDate](#pubdate--)
+- [lastBuildDate](#lastbuilddate--)
+- [category](#category-)
+- [generator](#generator--)
+- [docs](#docs--)
+- [cloud](#cloud-)
+- [ttl](#ttl-)
 - [image](#image)
-    - [imageUrl](#imageUrl)
-    - [imageTitle](#imageTitle)
-    - [imageLink](#imageLink)
-- [rating](#rating)
-- [textInput](#textInput)
-    - [textInputTitle](#textInputTitle)
-    - [textInputDesctiption](#textInputDesctiption)
-    - [textInputName](#textInputName)
-    - [textInputLink](#textInputLink)
-- [skipHours](#skipHours)
-- [skipDays](#skipDays)
-- [itunesImage](#itunesImage)
-- [itunesCategory](#itunesCategory)
-- [itunesExplicit](#itunesExplicit)
-- [itunesAuthor](#itunesAuthor)
-- [itunesOwner](#itunesOwner)
-- [itunesType](#itunesType)
-- [itunesNewFeedUrl](#itunesNewFeedUrl)
-- [itunesBlock](#itunesBlock)
-- [itunesComplete](#itunesComplete)
+    - [imageUrl](#imageurl-)
+    - [imageTitle](#imagetitle--)
+    - [imageLink](#imagelink--)
+- [rating](#rating-)
+- [textInput](#textinput)
+    - [textInputTitle](#textinputtitle-)
+    - [textInputDesctiption](#textinputdescription-)
+    - [textInputName](#textinputname-)
+    - [textInputLink](#textinputlink-)
+- [skipHours](#skiphours-)
+- [skipDays](#skipdays-)
+- [itunesImage](#itunesimage--)
+- [itunesCategory](#itunescategory--)
+- [itunesExplicit](#itunesexplicit-)
+- [itunesAuthor](#itunesauthor-)
+- [itunesOwner](#itunesowner-)
+- [itunesType](#itunestype-)
+- [itunesNewFeedUrl](#itunesnewfeedurl-)
+- [itunesBlock](#itunesblock-)
+- [itunesComplete](#itunescomplete-)
 
 ## Details
 
-### title
+### title (!)
 
 **Necessity:** required
 
@@ -61,7 +61,7 @@ The name of the property can be used in the `config.yml` file with the following
 >
 > If you make your title a long list of keywords in an attempt to game podcast search, your podcast will be removed from the Apple directory. **/Apple/**
 
-### link
+### link (-)
 
 **Necessity:** discouraged
 
@@ -75,7 +75,7 @@ The name of the property can be used in the `config.yml` file with the following
 >
 > Typically a home page for a podcast or a dedicated portion of a larger website. **/Apple/**
 
-### description
+### description (!)
 
 **Necessity:** required
 
@@ -89,7 +89,7 @@ The name of the property can be used in the `config.yml` file with the following
 
 > The description is properly encoded meaning that you can include links and formatting. But try to limit yourself to basics (e.g. bold, italic, links...) as this won't be viewed in browsers. **/Podcast-template/**
 
-### language
+### language (!)
 
 **Necessity:** required
 
@@ -105,7 +105,7 @@ The name of the property can be used in the `config.yml` file with the following
 >
 > Invalid language codes will cause your feed to fail Apple validation. **/Apple/**
 
-### copyright
+### copyright (-)
 
 **Necessity:** discouraged
 
@@ -117,7 +117,7 @@ The name of the property can be used in the `config.yml` file with the following
 
 > Copyright notice for content in the channel. **/RSS Advisory Board/**
 
-### managingEditor
+### managingEditor (?)
 
 **Necessity:** optional
 
@@ -127,7 +127,7 @@ The name of the property can be used in the `config.yml` file with the following
 
 > Email address for person responsible for editorial content. **/RSS Advisory Board/**
 
-### webMaster
+### webMaster (?)
 
 **Necessity:** optional
 
@@ -137,7 +137,7 @@ The name of the property can be used in the `config.yml` file with the following
 
 > Email address for person responsible for technical issues relating to channel. **/RSS Advisory Board/**
 
-### pubDate
+### pubDate (-)
 
 **Necessity:** discouraged
 
@@ -149,7 +149,7 @@ The name of the property can be used in the `config.yml` file with the following
 
 > The publication date for the content in the channel. For example, the New York Times publishes on a daily basis, the publication date flips once every 24 hours. That's when the pubDate of the channel changes. All date-times in RSS conform to the Date and Time Specification of RFC 822, with the exception that the year may be expressed with two characters or four characters (four preferred). **/RSS Advisory Board/**
 
-### lastBuildDate
+### lastBuildDate (-)
 
 **Necessity:** discouraged
 
@@ -161,7 +161,7 @@ The name of the property can be used in the `config.yml` file with the following
 
 > The last time the content of the channel changed. **/RSS Advisory Board/**
 
-### category
+### category (+)
 
 **Necessity:** recommended
 
@@ -173,7 +173,7 @@ The name of the property can be used in the `config.yml` file with the following
 
 > Even tough the RSS Advisory Board leaves the requirements very loose, I recommend choosing a category from iTunes' list of options. In case you want to have a different category from the iTunes defined ones you will have to specify a category from iTunes' list in the `itunesCategory` property. **/Podcast-template/**
 
-### generator
+### generator (-)
 
 **Necessity:** discouraged
 
@@ -183,7 +183,7 @@ The name of the property can be used in the `config.yml` file with the following
 
 > A string indicating the program used to generate the channel. **/RSS Advisory Board/**
 
-### docs
+### docs (-)
 
 **Necessity:** discouraged
 
@@ -193,7 +193,7 @@ The name of the property can be used in the `config.yml` file with the following
 
 > A URL that points to the documentation for the format used in the RSS file. It's probably a pointer to this page. It's for people who might stumble across an RSS file on a Web server 25 years from now and wonder what it is. **/RSS Advisory Board/**
 
-### cloud
+### cloud (?)
 
 **Necessity:** optional
 
@@ -205,7 +205,7 @@ The name of the property can be used in the `config.yml` file with the following
 
 > Cloud is an extremenly customizable property. For this reason anything you specify here will be simply enclose by `<cloud [property] />`. **/Podcast-template/**
 
-### ttl
+### ttl (?)
 
 **Necessity:** optional
 
@@ -229,7 +229,7 @@ The name of the property can be used in the `config.yml` file with the following
 >
 > **/Podcast-template/**
 
-### imageUrl
+### imageUrl (+)
 
 **Necessity:** recommended
 
@@ -241,7 +241,7 @@ The name of the property can be used in the `config.yml` file with the following
 
 > This is the URL that links to the artwork of the podcast. It is recommended to store this on an external server e.g. cloudinary. It is also possible to store it with this website, in which case you need to still provide the full URL. **/Podcast-template/**
 
-### imageTitle
+### imageTitle (-)
 
 **Necessity:** discouraged
 
@@ -251,7 +251,7 @@ The name of the property can be used in the `config.yml` file with the following
 
 > Describes the image, it's used in the ALT attribute of the HTML <img> tag when the channel is rendered in HTML. **/RSS Advisory Board/**
 
-### imageLink
+### imageLink (-)
 
 **Necessity:** discouraged
 
@@ -261,7 +261,7 @@ The name of the property can be used in the `config.yml` file with the following
 
 > The URL of the site, when the channel is rendered, the image is a link to the site. (Note, in practice the image <title> and <link> should have the same value as the channel's <title> and <link>.) **/RSS Advisory Board/**
 
-### rating
+### rating (?)
 
 **Necessity:** optional
 
@@ -279,7 +279,7 @@ The name of the property can be used in the `config.yml` file with the following
 
 > `textInput` is a property that may appear in the feed, but you cannot directly edit it. This property is made up of 4 other properties: `textInputTitle`, `textInputDescription`, `textInputName` and `textInputLink`. If all of these properties are set then `textInput` will appear in the feed. **/Podcast-template/**
 
-### textInputTitle
+### textInputTitle (?)
 
 **Necessity:** optional
 
@@ -289,7 +289,7 @@ The name of the property can be used in the `config.yml` file with the following
 
 > The label of the Submit button in the text input area. **/RSS Advisory Board/**
 
-### textInputDescription
+### textInputDescription (?)
 
 **Necessity:** optional
 
@@ -299,7 +299,7 @@ The name of the property can be used in the `config.yml` file with the following
 
 > Explains the text input area. **/RSS Advisory Board/**
 
-### textInputName
+### textInputName (?)
 
 **Necessity:** optional
 
@@ -309,7 +309,7 @@ The name of the property can be used in the `config.yml` file with the following
 
 > The name of the text object in the text input area. **/RSS Advisory Board/**
 
-### textInputLink
+### textInputLink (?)
 
 **Necessity:** optional
 
@@ -319,7 +319,7 @@ The name of the property can be used in the `config.yml` file with the following
 
 > The URL of the CGI script that processes text input requests. **/RSS Advisory Board/**
 
-### skipHours
+### skipHours (?)
 
 **Necessity:** optional
 
@@ -329,7 +329,7 @@ The name of the property can be used in the `config.yml` file with the following
 
 > A hint for aggregators telling them which hours they can skip. This element contains up to 24 <hour> sub-elements whose value is a number between 0 and 23, representing a time in GMT, when aggregators, if they support the feature, may not read the channel on hours listed in the <skipHours> element. The hour beginning at midnight is hour zero. **/RSS Advisory Board/**
 
-### skipDays
+### skipDays (?)
 
 **Necessity:** optional
 
@@ -339,7 +339,7 @@ The name of the property can be used in the `config.yml` file with the following
 
 > A hint for aggregators telling them which days they can skip. This element contains up to seven <day> sub-elements whose value is Monday, Tuesday, Wednesday, Thursday, Friday, Saturday or Sunday. Aggregators may not read the channel during days listed in the <skipDays> element. **/RSS Advisory Board/**
 
-### itunesImage
+### itunesImage (-)(!)
 
 **Necessity:** **Discouraged** because it takes its value from the `image` property. But if you didn't define that property or your image isn't iTunes compatible then this property is **required**.
 
@@ -364,7 +364,7 @@ The name of the property can be used in the `config.yml` file with the following
 
 Make sure the file type in the URL matches the actual file type of the image file.
 
-### itunesCategory
+### itunesCategory (-)(!)
 
 **Necessity:** **Discouraged** if you specified an iTunes compatible category for the `category` property. Otherwise if you didn't specify that property or it isn't an iTunes compatible property then this property is **required**.
 
@@ -381,7 +381,7 @@ Make sure the file type in the URL matches the actual file type of the image fil
 > You can also define a subcategory if one is available within your category. Although you can specify more than one category and subcategory in your feed, Apple Podcasts only recognizes the first category and subcategory. For a complete list of categories and subcategories, see [Apple Podcasts categories](https://help.apple.com/itc/podcasts_connect/#/itc9267a2f12).
 > **/Apple/**
 
-### itunesExplicit
+### itunesExplicit (!)
 
 **Necessity:** required
 
@@ -402,7 +402,7 @@ Make sure the file type in the URL matches the actual file type of the image fil
 > **false** if you specify false, indicating that your podcast doesn’t contain explicit language or adult content, Apple Podcasts displays a Clean parental advisory graphic for your podcast.
 > **/Apple/**
 
-### itunesAuthor
+### itunesAuthor (+)
 
 **Necessity:** recommended
 
@@ -428,7 +428,7 @@ Make sure the file type in the URL matches the actual file type of the image fil
 
 > This property might appear on the feed but you have no way of directly editing it. This property is made up of two other properties: `itunesOwnerEmail` and `itunesOwnerName`. If both of these properties are defined then this item will appear in the feed. **/Podcast-template/**
 
-### itunesOwnerEmail
+### itunesOwnerEmail (+)
 
 **Necessity:** recommended
 
@@ -436,7 +436,7 @@ Make sure the file type in the URL matches the actual file type of the image fil
 
 > This email can be the email of one of the hosts' email or the podcast's email or even the email of the network. Whoever Apple should talk to regarding the podcast. **/Podcast-template/**
 
-### itunesOwnerName
+### itunesOwnerName (+)
 
 **Necessity:** recommended
 
@@ -444,7 +444,7 @@ Make sure the file type in the URL matches the actual file type of the image fil
 
 > The name of the person Apple should address in the email sent to `itunesOwnerEamil`.
 
-### itunesType
+### itunesType (?)
 
 **Necessity:** optional
 
@@ -469,7 +469,7 @@ Make sure the file type in the URL matches the actual file type of the image fil
 > For new subscribers, Apple Podcasts adds the first episode to their Library, or the entire current season if using seasons.
 > **/Apple/**
 
-### itunesNewFeedUrl
+### itunesNewFeedUrl (?)
 
 **Necessity:** optional
 
@@ -489,7 +489,7 @@ Make sure the file type in the URL matches the actual file type of the image fil
 > Note: The <itunes:new-feed-url> tag reports new feed URLs to Apple Podcasts and isn’t displayed in Apple Podcasts.
 > **/Apple/**
 
-### itunesBlock
+### itunesBlock (?)
 
 **Necessity:** optional
 
@@ -506,7 +506,7 @@ Make sure the file type in the URL matches the actual file type of the image fil
 > Specifying any value other than Yes has no effect.
 > **/Apple/**
 
-### itunesComplete
+### itunesComplete (?)
 
 **Necessity:** optional
 

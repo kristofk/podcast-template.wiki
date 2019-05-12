@@ -12,6 +12,12 @@ Every property can have 1 of 4 necessity levels:
 3. **Optional**: Nobody will bet an eye on you if you skip these properties but I had to include theme for my fellow completionists.
 4. **Discouraged**: properties are set automatically by this system or have default values that are necessary to change.
 
+*For convenience there the necessity of each property is also signaled with icons:*
+- *!: required*
+- *+: recommended*
+- *-: discouraged*
+- *?: optional*
+
 ### Default value
 
 Some values have default values:
