@@ -6,9 +6,8 @@ The name of the property can be used in the `config.yml` file with the following
 
 *Some of the descriptions of the following items were imported from external source. In these cases the source will be linked to at the end of the description.*
 
-## RSS Advisory Board
-
-- [title][1]
+## Properties
+- [title](#title)
 - [link](#link)
 - [description](#description)
 - [language](#language)
@@ -22,14 +21,16 @@ The name of the property can be used in the `config.yml` file with the following
 - [docs](#docs)
 - [cloud](#cloud)
 - [ttl](#ttl)
-- [imageUrl](#imageUrl)
-- [imageTitle](#imageTitle)
-- [imageLink](#imageLink)
+- [image](#image)
+    - [imageUrl](#imageUrl)
+    - [imageTitle](#imageTitle)
+    - [imageLink](#imageLink)
 - [rating](#rating)
-- [textInputTitle](#textInputTitle)
-- [textInputDesctiption](#textInputDesctiption)
-- [textInputName](#textInputName)
-- [textInputLink](#textInputLink)
+- [textInput](#textInput)
+    - [textInputTitle](#textInputTitle)
+    - [textInputDesctiption](#textInputDesctiption)
+    - [textInputName](#textInputName)
+    - [textInputLink](#textInputLink)
 - [skipHours](#skipHours)
 - [skipDays](#skipDays)
 - [itunesImage](#itunesImage)
@@ -92,15 +93,15 @@ The name of the property can be used in the `config.yml` file with the following
 
 **Necessity:** required
 
-**Options:** from [Netscape][2] or [W3][3] or [ISO 639][4]
+**Options:** from [Netscape][rssLanguageCodes] or [W3][W3LanguageCodes] or [ISO 639][ISO639LanguageCodes]
 
 **Authority:** Apple, RSS Advisory Board
 
-> The language the channel is written in. This allows aggregators to group all Italian language sites, for example, on a single page. A list of allowable values for this element, as provided by Netscape, is [here][5]. You may also use [values defined][6] by the W3C. **/RSS Advisory Board/**
+> The language the channel is written in. This allows aggregators to group all Italian language sites, for example, on a single page. A list of allowable values for this element, as provided by Netscape, is [here][rssLanguageCodes]. You may also use [values defined][W3LanguageCodes] by the W3C. **/RSS Advisory Board/**
 
 > The language spoken on the show.
 >
-> Because Apple Podcasts is available in territories around the world, it is critical to specify the language of a podcast. Apple Podcasts only supports values from the [ISO 639][7] list (two-letter language codes, with some possible modifiers, such as "en-us").
+> Because Apple Podcasts is available in territories around the world, it is critical to specify the language of a podcast. Apple Podcasts only supports values from the [ISO 639][ISO639LanguageCodes] list (two-letter language codes, with some possible modifiers, such as "en-us").
 >
 > Invalid language codes will cause your feed to fail Apple validation. **/Apple/**
 
@@ -142,7 +143,7 @@ The name of the property can be used in the `config.yml` file with the following
 
 **Default value:** Release date of the latest episode.
 
-**Syntax:** [RFC 822](https://www.w3.org/Protocols/rfc822/#z28)
+**Syntax:** [RFC 822][RFC822DateSyntax]
 
 **Authority:** RSS Advisory Board
 
@@ -154,7 +155,7 @@ The name of the property can be used in the `config.yml` file with the following
 
 **Default value:** Date of when the feed was last generated.
 
-**Syntax:** [RFC 822](https://www.w3.org/Protocols/rfc822/#z28)
+**Syntax:** [RFC 822][RFC822DateSyntax]
 
 **Authority:** RSS Advisory Board
 
@@ -164,11 +165,11 @@ The name of the property can be used in the `config.yml` file with the following
 
 **Necessity:** recommended
 
-**Options:** Recommended you choose from [iTunes categories](https://help.apple.com/itc/podcasts_connect/#/itc9267a2f12).
+**Options:** Recommended you choose from [iTunes categories][ApplePodcastCategories].
 
 **Authority:** RSS Advisory Board
 
-> Specify one or more categories that the channel belongs to. Follows the same rules as the <item>-level [category](http://www.rssboard.org/rss-specification#ltcategorygtSubelementOfLtitemgt) element. [More info](http://www.rssboard.org/rss-specification#syndic8). **/RSS Advisory Board/**
+> Specify one or more categories that the channel belongs to. Follows the same rules as the <item>-level [category][RSScategorySpecs] element. [More info](http://www.rssboard.org/rss-specification#syndic8). **/RSS Advisory Board/**
 
 > Even tough the RSS Advisory Board leaves the requirements very loose, I recommend choosing a category from iTunes' list of options. In case you want to have a different category from the iTunes defined ones you will have to specify a category from iTunes' list in the `itunesCategory` property. **/Podcast-template/**
 
@@ -200,7 +201,9 @@ The name of the property can be used in the `config.yml` file with the following
 
 **Authority:** RSS Advisory Board
 
-> Allows processes to register with a cloud to be notified of updates to the channel, implementing a lightweight publish-subscribe protocol for RSS feeds. More info [here](http://www.rssboard.org/rss-specification#ltcloudgtSubelementOfLtchannelgt). **/RSS Advisory Board/**
+> Allows processes to register with a cloud to be notified of updates to the channel, implementing a lightweight publish-subscribe protocol for RSS feeds. More info [here][RSScloudSpecs]. **/RSS Advisory Board/**
+
+> Cloud is an extremenly customizable property. For this reason anything you specify here will be simply enclose by `<cloud [property] />`. **/Podcast-template/**
 
 ### ttl
 
@@ -210,7 +213,7 @@ The name of the property can be used in the `config.yml` file with the following
 
 **Authority:** RSS Advisory Board
 
-> ttl stands for time to live. It's a number of minutes that indicates how long a channel can be cached before refreshing from the source. More info [here](http://www.rssboard.org/rss-specification#ltttlgtSubelementOfLtchannelgt). **/RSS Advisory Board/**
+> ttl stands for time to live. It's a number of minutes that indicates how long a channel can be cached before refreshing from the source. More info [here]([RSSttlSpecs]). **/RSS Advisory Board/**
 
 ### image
 
@@ -305,6 +308,16 @@ The name of the property can be used in the `config.yml` file with the following
 **Authority:** RSS Advisory Board
 
 > The name of the text object in the text input area. **/RSS Advisory Board/**
+
+### textInputLink
+
+**Necessity:** optional
+
+**Default value:** nil
+
+**Authority:** RSS Advisory Board
+
+> The URL of the CGI script that processes text input requests. **/RSS Advisory Board/**
 
 ### skipHours
 
@@ -510,10 +523,12 @@ Make sure the file type in the URL matches the actual file type of the image fil
 > Specifying any value other than Yes has no effect.
 > **/Apple/**
 
-[1]:	#title
-[2]:	http://www.rssboard.org/rss-language-codes
-[3]:	https://www.w3.org/TR/REC-html40/struct/dirlang.html#langcodes
-[4]:	http://www.loc.gov/standards/iso639-2/php/code_list.php
-[5]:	http://www.rssboard.org/rss-language-codes
-[6]:	https://www.w3.org/TR/REC-html40/struct/dirlang.html#langcodes
-[7]:	http://www.loc.gov/standards/iso639-2/php/code_list.php
+[rssLanguageCodes]:	http://www.rssboard.org/rss-language-codes
+[W3LanguageCodes]:	https://www.w3.org/TR/REC-html40/struct/dirlang.html#langcodes
+[ISO639LanguageCodes]:	http://www.loc.gov/standards/iso639-2/php/code_list.php
+[RFC822DateSyntax]: https://www.w3.org/Protocols/rfc822/#z28
+[ApplePodcastCategories]: https://help.apple.com/itc/podcasts_connect/#/itc9267a2f12
+
+[RSSttlSpecs]: http://www.rssboard.org/rss-specification#ltttlgtSubelementOfLtchannelgt
+[RSScategorySpecs]: http://www.rssboard.org/rss-specification#ltcategorygtSubelementOfLtitemgt
+[RSScloudSpecs]: http://www.rssboard.org/rss-specification#ltcloudgtSubelementOfLtchannelgt
