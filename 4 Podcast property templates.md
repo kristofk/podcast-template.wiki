@@ -1,8 +1,10 @@
 These are templates that you can copy and paste in your `_config.yml` file. These templates only include properties that relate to the whole podcast.
 
-You can find more information about the individual properties on the [Podcast properties](https://github.com/kristofk/podcast-template/wiki/Podcast-properties) page. 
+You can find more information about the individual properties on the [Podcast properties](https://github.com/kristofk/podcast-template/wiki/2-Podcast-properties) page. 
 
 ## Bare minimum
+
+Fastest and easiest way to get started.
 
 These are all the properties that:
 
@@ -36,6 +38,8 @@ plugins:
 
 ## Bare minimum + recommended
 
+Maximise your chances of getting featured on iTunes.
+
 These are all the properties in that are
  
 - related to podcasting 
@@ -68,6 +72,8 @@ plugins:
 ```
 
 ## Bare minimum + recommended + optional
+
+Great for editing features that aren't necessarily related for podcasting.
 
 These are all the properties:
 
@@ -117,6 +123,8 @@ plugins:
 ```
 
 ## Every property
+
+For the most hardcore podcasters only...
 
 These are all the properties on an RSS feed.
 

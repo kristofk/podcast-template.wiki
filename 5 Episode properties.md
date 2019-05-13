@@ -2,35 +2,37 @@ This is a collection of the properties that can be specified for each episode in
 
 ## Porperties
 
-- [title](#title)
-- [link](#link)
-- [description](#description)
-- [author](#author)
-- [category](#category)
-    - [categoryDomain](#categoryDomain)
-- [comments](#comments)
+- [title](#title) ![required](badges/necessity-required.svg) ![optional](badges/necessity-optional.svg)
+- [link](#link) ![discouraged](badges/necessity-discouraged.svg) ![default value](badges/default-value.svg) ![syntax](badges/syntax-enforced.svg)
+- [description](#description) ![required](badges/necessity-required.svg) ![optional](badges/necessity-optional.svg)
+- [author](#author) ![optional](badges/necessity-optional.svg) ![default value](badges/default-value.svg) ![syntax](badges/syntax-enforced.svg)
+- [category](#category) ![optional](badges/necessity-optional.svg) ![default value](badges/default-value.svg)
+    - [categoryDomain](#categorydomain)
+- [comments](#comments) ![optional](badges/necessity-optional.svg)
 - [enclosure](#enclosure)
-    - [enclosureUrl](#enclosureUrl)
-    - [enclosureLength](#enclosureLength)
-    - [enclosureType](#enclosureType)
-- [guid](#guid)
-    - [guidIsPermalink](#guidIsPermalink)
-- [pubDate](#pubDate)
+    - [enclosureUrl](#enclosureurl) ![required](badges/necessity-required.svg)
+    - [enclosureLength](#enclosurelength) ![required](badges/necessity-required.svg) ![syntax](badges/syntax-enforced.svg)
+    - [enclosureType](#enclosuretype) ![optional](badges/necessity-optional.svg) ![default value](badges/default-value.svg) ![syntax](badges/syntax-enforced.svg)
+- [guid](#guid) ![discouraged](badges/necessity-discouraged.svg) ![default value](badges/default-value.svg)
+- [guidIsPermalink](#guidispermalink) ![discouraged](badges/necessity-discouraged.svg) ![default value](badges/default-value.svg) ![syntax](badges/syntax-enforced.svg)
+- [pubDate](#pubdate) ![recommended](badges/necessity-recommended.svg) ![default value](badges/default-value.svg) ![syntax](badges/syntax-enforced.svg)
 - [source](#source)
-    - [sourceUrl](#sourceUrl)
-    - [sourceTitle](#sourceTitle)
-- [itunesTitle](#ituensTitle)
-- [itunesDuration](#itunesDuration)
-- [itunesImage](#itunesImage)
-- [itunesExplicit](#itunesExplicit)
-- [itunesEpisode](#itunesEpisode)
-- [itunesSeason](#itunesSeason)
-- [itunesEpisodeType](#itunesEpisodeType)
-- [itunesBlock](#itunesBlock)
+    - [sourceUrl](#sourceurl) ![optional](badges/necessity-optional.svg)
+    - [sourceTitle](#sourcetitle) ![optional](badges/necessity-optional.svg)
+- [itunesTitle](#ituenstitle)![discouraged](badges/necessity-discouraged.svg) ![required](badges/necessity-required.svg)
+- [itunesDuration](#itunesduration) ![recommended](badges/necessity-recommended.svg) ![syntax](badges/syntax-enforced.svg)
+- [itunesImage](#itunesimage) ![discouraged](badges/necessity-discouraged.svg) ![required](badges/necessity-required.svg) ![default value](badges/default-value.svg) ![syntax](badges/syntax-enforced.svg)
+- [itunesExplicit](#itunesexplicit) ![optional](badges/necessity-optional.svg) ![default value](badges/default-value.svg) ![syntax](badges/syntax-enforced.svg)
+- [itunesEpisode](#itunesepisode) ![optional](badges/necessity-optional.svg)
+- [itunesSeason](#itunesseason) ![optional](badges/necessity-optional.svg)
+- [itunesEpisodeType](#itunesepisodetype) ![optional](badges/necessity-optional.svg) ![default value](badges/default-value.svg) ![syntax](badges/syntax-enforced.svg)
+- [itunesBlock](#itunesblock) ![optional](badges/necessity-optional.svg) ![syntax](badges/syntax-enforced.svg)
 
 ## Details of the properties
 
 ### title
+
+![required](badges/necessity-required.svg) ![optional](badges/necessity-optional.svg)
 
 **Necessity:** required / optional (All elements of an item are optional, however at least one of title or description must be present.)
 
@@ -39,6 +41,8 @@ This is a collection of the properties that can be specified for each episode in
 > The title of the item. **/RSS Advisory Board/**
 
 ### link
+
+![discouraged](badges/necessity-discouraged.svg) ![default value](badges/default-value.svg) ![syntax](badges/syntax-enforced.svg)
 
 **Necessity:** discouraged
 
@@ -57,7 +61,9 @@ This is a collection of the properties that can be specified for each episode in
 
 ### description
 
-**Necessity:** required / optional
+![required](badges/necessity-required.svg) ![recommended](badges/necessity-recommended.svg)
+
+**Necessity:** required / optional (All elements of an item are optional, however at least one of title or description must be present.)
 
 **Default value:** IMPORTANT: This property is the body of the posts. If you want the body of the post to differ from the description property, then you can specify this value in the header.
 
@@ -74,7 +80,7 @@ This is a collection of the properties that can be specified for each episode in
 
 ### author
 
-**Necessity:** optional
+![optional](badges/necessity-optional.svg) ![default value](badges/default-value.svg) ![syntax](badges/syntax-enforced.svg)
 
 **Default value:** Value of `site.email` and `site.title`.
 
@@ -89,7 +95,7 @@ This is a collection of the properties that can be specified for each episode in
 
 ### category
 
-**Necessity:** discouraged
+![discouraged](badges/necessity-discouraged.svg) ![default value](badges/default-value.svg)
 
 **Default value:** The value of the `categroy` property for the Podcast.
 
@@ -102,7 +108,7 @@ This is a collection of the properties that can be specified for each episode in
 
 ### comments
 
-**Necessity:** optional
+![optional](badges/necessity-optional.svg)
 
 **Authority:** RSS Advisory Board
 
@@ -121,7 +127,7 @@ This is a collection of the properties that can be specified for each episode in
 
 ### enclosureUrl
 
-**Necessity:** required
+![required](badges/necessity-required.svg)
 
 **Authority:** RSS Advisory Board, Apple
 
@@ -129,7 +135,7 @@ This is a collection of the properties that can be specified for each episode in
 
 ### enclosureLength
 
-**Necessity:** required
+![required](badges/necessity-required.svg) ![syntax](badges/syntax-enforced.svg)
 
 **Syntax:** The size of the file in bytes.
 
@@ -139,7 +145,7 @@ This is a collection of the properties that can be specified for each episode in
 
 ### enclosureType
 
-**Necessity:** recommended
+![optional](badges/necessity-optional.svg) ![default value](badges/default-value.svg) ![syntax](badges/syntax-enforced.svg)
 
 **Default value:** `audio/mpeg` (aka. mp3)
 
@@ -151,7 +157,7 @@ This is a collection of the properties that can be specified for each episode in
 
 ### guid
 
-**Necessity:** recommended
+![discouraged](badges/necessity-discouraged.svg) ![default value](badges/default-value.svg)
 
 **Default value:** The URL of this post.
 
@@ -172,7 +178,7 @@ This is a collection of the properties that can be specified for each episode in
 
 ### guidIsPermalink
 
-**Necessity:** optional
+![optional](badges/necessity-optional.svg) ![default value](badges/default-value.svg) ![syntax](badges/syntax-enforced.svg)
 
 **Options:** `true`
 
@@ -182,7 +188,7 @@ This is a collection of the properties that can be specified for each episode in
 
 ### pubDate
 
-**Necessity:** recommended
+![recommended](badges/necessity-recommended.svg) ![default value](badges/default-value.svg) ![syntax](badges/syntax-enforced.svg)
 
 **Default value:** The date that appears in the name of the file.
 
@@ -202,9 +208,7 @@ This property is a property that may appear in the feed but you cannot directly 
 
 ### sourceUrl
 
-**Necessity:** optional
-
-**Options:** The
+![optional](badges/necessity-optional.svg)
 
 **Authority:** RSS Advisory Board
 
@@ -212,7 +216,7 @@ This property is a property that may appear in the feed but you cannot directly 
 
 ### sourceTitle
 
-**Necessity:** optional
+![optional](badges/necessity-optional.svg)
 
 **Authority:** RSS Advisory Board
 
@@ -220,7 +224,9 @@ This property is a property that may appear in the feed but you cannot directly 
 
 ### itunesTitle
 
-**Necessity:** discouraged / required
+![discouraged](badges/necessity-discouraged.svg) ![required](badges/necessity-required.svg)
+
+**Necessity:** If the title property is empty then you must add a value to this property.
 
 **Default value:** The value of the `title` property.
 
@@ -241,7 +247,7 @@ This property is a property that may appear in the feed but you cannot directly 
 
 ### itunesDuration
 
-**Necessity:** recommended
+![recommended](badges/necessity-recommended.svg) ![syntax](badges/syntax-enforced.svg)
 
 **Syntax:** The duration of the episode in seconds.
 
@@ -254,7 +260,9 @@ This property is a property that may appear in the feed but you cannot directly 
 
 ### itunesImage
 
-**Necessity:** discouraged, recommended
+![discouraged](badges/necessity-discouraged.svg) ![required](badges/necessity-required.svg) ![default value](badges/default-value.svg) ![syntax](badges/syntax-enforced.svg)
+
+**Necessity:** If the `itunesImage` or `imageUrl` property isn't filled for the cahnnel then  you must fill this.
 
 **Default value:** The value of `itunesImage` in the channel properties.
 
@@ -281,7 +289,9 @@ This property is a property that may appear in the feed but you cannot directly 
 
 ### itunesExplicit
 
-**Necessity:** recommended
+![recommended](badges/necessity-recommended.svg) ![syntax](badges/syntax-enforced.svg)
+
+**Default value:** The `itunesExplicit` property for the channel.
 
 **Options:** `true` or `false`
 
@@ -300,7 +310,7 @@ This property is a property that may appear in the feed but you cannot directly 
 
 ### itunesEpisode
 
-**Necessity:** recommended
+![optional](badges/necessity-optional.svg)
 
 **Authority:** Apple
 
@@ -317,7 +327,7 @@ This property is a property that may appear in the feed but you cannot directly 
 
 ### itunesSeason
 
-**Necessity:** recommended
+![optional](badges/necessity-optional.svg)
 
 **Authority:** Apple
 
@@ -334,7 +344,9 @@ This property is a property that may appear in the feed but you cannot directly 
 
 ### itunesEpisodeType
 
-**Necessity:** recommended
+![optional](badges/necessity-optional.svg) ![default value](badges/default-value.svg) ![syntax](badges/syntax-enforced.svg)
+
+**Default value:** `full`
 
 **Options:** `full` or `trailer` or `bonus`
 
@@ -372,7 +384,7 @@ This property is a property that may appear in the feed but you cannot directly 
 
 ### itunesBlock
 
-**Necessity:** recommended
+![optional](badges/necessity-optional.svg) ![syntax](badges/syntax-enforced.svg)
 
 **Options:** `Yes`
 
